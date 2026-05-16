@@ -1,0 +1,8 @@
+{
+  "name": "Moss Farms Bakery",
+  "description": "Artisan brownies, stuffed cookies & baked goods at the Moss Farms stand in Elmira, NY. Open daily — first come, first served.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
